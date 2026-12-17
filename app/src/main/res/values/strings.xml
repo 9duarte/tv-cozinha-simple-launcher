@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Tv Cozinha</string>
+    <string name="auto_open_service_description">Abre automaticamente a câmara na aplicação Xiaomi Home quando é aberta a partir do menu Tv Cozinha. Não lê nem altera mais nada.</string>
+</resources>
