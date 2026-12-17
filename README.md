@@ -10,6 +10,16 @@ Ao ligar a TV aparecem dois quadrados grandes, com letras grandes e números:
 
 Também se pode navegar com as **setas** e carregar em **OK**.
 
+## Capturas de ecrã
+
+**Menu principal**
+
+![Menu principal com os quadrados da câmara e da televisão](docs/menu.png)
+
+**Todas as aplicações** (tecla `0`)
+
+![Lista com todas as aplicações instaladas](docs/todas-as-apps.png)
+
 ## Funcionalidades
 
 - **Ecrã inicial próprio:** a app substitui o ecrã inicial da TV. O botão da casa, dentro de uma app, volta ao menu (ou à lista de apps, se foi de lá que a app foi aberta).
